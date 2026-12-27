@@ -1,0 +1,60 @@
+{
+  "enabled": true,
+  "personal_measured_enabled": false,
+  "plan": "pro_100",
+  "plan_authority": "per_turn_rate_limits",
+  "plan_source_url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+  "plan_checked_date": "2026-12-27",
+  "plan_calibration_note": "The plan field selects the reference sample only. The billed plan comes from the current task. Per-model samples take priority over the mixed reference.",
+  "standard_rate_source_url": "https://learn.chatgpt.com/docs/pricing?codex-pricing-plans=individual#token-rates",
+  "pro100_models": {
+    "gpt-6.3-astra": {
+      "source_url": "https://community.openai.com/t/pro-100-needs-a-before-and-after-usage-calculator-my-astra-logs-show-why/1435598",
+      "weekly_used_percent": 82.04,
+      "usage": {
+        "input_tokens": 1569074526,
+        "cached_input_tokens": 1549707648,
+        "output_tokens": 3830754,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 1572905280
+      }
+    }
+  },
+  "pro100_reference": {
+    "source_url": "https://www.reddit.com/r/codex/comments/1xzpfjy/gpt_200_usage_in_for_the_subscription_tier/",
+    "source_author": "carbohydratecrab",
+    "weekly_used_percent": 100,
+    "usage_by_model": {
+      "gpt-6.2-astra": {
+        "input_tokens": 926875429,
+        "cached_input_tokens": 917745792,
+        "output_tokens": 1913872,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 928789301
+      },
+      "gpt-6.2-sol": {
+        "input_tokens": 984216302,
+        "cached_input_tokens": 978467584,
+        "output_tokens": 816390,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 985032692
+      },
+      "gpt-6.1-sol": {
+        "input_tokens": 366982148,
+        "cached_input_tokens": 358837632,
+        "output_tokens": 878402,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 367860550
+      },
+      "gpt-5.6-luna": {
+        "input_tokens": 487662363,
+        "cached_input_tokens": 462322688,
+        "output_tokens": 371220,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 488033583
+      }
+    },
+    "coverage": "Author reports about100%weekly of$100subscription, mixedmodels; no speed or independent verification. Source input excludes cache; converted to inclusive input here."
+  },
+  "capacity_source_url": "https://modeldial.com/en/subscriptions/codex?currency=USD&period=month&provider=OpenAI&view=catalog"
+}

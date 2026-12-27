@@ -1,0 +1,32 @@
+# Local overrides, installations, generated output and diagnostics
+paths.local.json
+*.local.*
+out/
+cache/
+__pycache__/
+.venv/
+.pytest_cache/
+.vs/
+*.py[cod]
+*.exe
+*.pdb
+*.dll
+*.log
+*.zip
+*.rar
+*.sqlite*
+*.jsonl
+*.db
+*.png
+*.json
+!quota-calibration.json
+python-path.txt
+RESTORE.txt
+.env*
+hud-usage/
+sessions/
+qa-*/
+
+# Local notes and past validation reports
+/*_RU.txt
+!/README_RU.txt

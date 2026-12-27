@@ -1,0 +1,17 @@
+CodexStatusbar — event-driven window tracking reference
+
+Project: https://github.com/dongyue-19/codex-statusbar
+Pinned revision: 17f0ddd25512b9a823b56a37da325d36ca53971f
+Inspected source:
+https://github.com/dongyue-19/codex-statusbar/blob/17f0ddd25512b9a823b56a37da325d36ca53971f/src/CodexStatusbar/HostWindowEvents.cs
+https://github.com/dongyue-19/codex-statusbar/blob/17f0ddd25512b9a823b56a37da325d36ca53971f/src/CodexStatusbar/PositionFastPath.cs
+
+HostWindowEvents.cs in this project adapts its process-scoped, out-of-context
+WinEvent subscription approach for .NET Framework. It omits the upstream
+diagnostics/sampler and exposes a minimal callback for the local scheduler.
+
+Copyright (c) 2026 CodexStatusbar contributors. MIT License included verbatim.
+
+Upstream THIRD-PARTY-NOTICES.md and LICENSE-codex-token-overlay are retained
+alongside this notice to preserve the original project's attribution chain.
+No upstream executable or release package is included or executed.
